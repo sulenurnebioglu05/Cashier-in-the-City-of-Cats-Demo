@@ -1,0 +1,120 @@
+[gd_scene format=3 uid="uid://blms8ejk3safu"]
+
+[ext_resource type="Script" uid="uid://oblp7eumt6m7" path="res://main_menu.gd" id="1_06t4h"]
+[ext_resource type="PackedScene" uid="uid://cjanwm3sy2x37" path="res://Scenes/Levels/Level_01.tscn" id="2_7vrkn"]
+[ext_resource type="FontFile" uid="uid://b4hg8jt1vtuie" path="res://Assets/Fonts/KGThisIsNotGoodbye.ttf" id="3_mdnh5"]
+[ext_resource type="Texture2D" uid="uid://b0nwbadf62wlp" path="res://Assets/Textures/ana_menu_arkaplan.jpg" id="3_ws7n8"]
+[ext_resource type="Texture2D" uid="uid://bejj4vr48w6ys" path="res://Assets/Textures/logo.png" id="4_1l2mg"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_rhts7"]
+bg_color = Color(0.18039216, 0.34117648, 0.20392157, 1)
+skew = Vector2(0.095, 0.07)
+border_width_left = 8
+border_width_top = 3
+border_color = Color(1, 1, 1, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+corner_detail = 20
+shadow_size = 4
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ewkel"]
+bg_color = Color(0.7764706, 0.101960786, 0.101960786, 1)
+skew = Vector2(0.095, 0.07)
+border_width_left = 8
+border_width_top = 3
+border_color = Color(1, 1, 1, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+corner_detail = 20
+shadow_size = 4
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_mdnh5"]
+bg_color = Color(0.18039216, 0.34117648, 0.20392157, 0.7254902)
+skew = Vector2(0.095, 0.07)
+border_width_left = 8
+border_width_top = 3
+border_color = Color(1, 1, 1, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+corner_detail = 20
+shadow_size = 4
+
+[node name="MainMenu" type="Control" unique_id=1529166994]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_06t4h")
+first_level_scene = ExtResource("2_7vrkn")
+
+[node name="NewGameButton" type="Button" parent="." unique_id=66343846]
+custom_minimum_size = Vector2(1.085, 0)
+layout_mode = 0
+offset_left = 146.0
+offset_top = 302.0
+offset_right = 293.7143
+offset_bottom = 349.0
+theme_override_fonts/font = ExtResource("3_mdnh5")
+theme_override_font_sizes/font_size = 28
+theme_override_styles/normal = SubResource("StyleBoxFlat_rhts7")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_ewkel")
+theme_override_styles/hover = SubResource("StyleBoxFlat_mdnh5")
+text = "Yeni Oyun"
+
+[node name="Settings" type="Button" parent="." unique_id=1129487791]
+custom_minimum_size = Vector2(1.085, 0)
+layout_mode = 0
+offset_left = 146.0
+offset_top = 389.0
+offset_right = 293.7143
+offset_bottom = 436.0
+theme_override_fonts/font = ExtResource("3_mdnh5")
+theme_override_font_sizes/font_size = 28
+theme_override_styles/normal = SubResource("StyleBoxFlat_rhts7")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_ewkel")
+theme_override_styles/hover = SubResource("StyleBoxFlat_mdnh5")
+text = "Ayarlar"
+
+[node name="Exit" type="Button" parent="." unique_id=1738001127]
+custom_minimum_size = Vector2(1.085, 0)
+layout_mode = 0
+offset_left = 147.0
+offset_top = 477.0
+offset_right = 294.7143
+offset_bottom = 524.0
+theme_override_fonts/font = ExtResource("3_mdnh5")
+theme_override_font_sizes/font_size = 28
+theme_override_styles/normal = SubResource("StyleBoxFlat_rhts7")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_ewkel")
+theme_override_styles/hover = SubResource("StyleBoxFlat_mdnh5")
+text = "Çıkış
+"
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=986253642]
+z_index = -1
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("3_ws7n8")
+
+[node name="TextureRect2" type="TextureRect" parent="TextureRect" unique_id=870677442]
+layout_mode = 0
+offset_left = 39.0
+offset_top = 18.0
+offset_right = 471.0
+offset_bottom = 283.0
+texture = ExtResource("4_1l2mg")
+
+[connection signal="pressed" from="NewGameButton" to="." method="_on_new_game_button_pressed"]

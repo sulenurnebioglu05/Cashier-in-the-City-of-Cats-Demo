@@ -1,0 +1,457 @@
+[gd_scene format=4 uid="uid://cjanwm3sy2x37"]
+
+[ext_resource type="Script" uid="uid://cqoiy0lwmsseb" path="res://Scripts/level_01.gd" id="1_6jlo1"]
+[ext_resource type="PackedScene" uid="uid://cyti38f0lagf2" path="res://Scenes/Prefabs/LevelFinishDoor.tscn" id="1_oqkjg"]
+[ext_resource type="AudioStream" uid="uid://3o2823ad73xb" path="res://Assets/Sound/FX/iett-akbil-sesi-2020_devmp3indir-mp3cut.mp3" id="2_gw1is"]
+[ext_resource type="PackedScene" uid="uid://w7m6tehvvy3g" path="res://Scenes/Prefabs/player.tscn" id="2_pay8t"]
+[ext_resource type="AudioStream" uid="uid://d3qvni883tylv" path="res://Assets/Sound/FX/yetersiz-bakiye-iett.mp3" id="3_3cagf"]
+[ext_resource type="PackedScene" uid="uid://bfmh3fm2de78o" path="res://Scenes/Prefabs/Coin.tscn" id="3_rrh80"]
+[ext_resource type="Texture2D" uid="uid://bk1dxu66aptlx" path="res://Assets/Textures/tilesheet.png" id="6_5vjlm"]
+[ext_resource type="PackedScene" uid="uid://bnngk43tmnadv" path="res://Scenes/Prefabs/UserInterface.tscn" id="9_3dt7p"]
+[ext_resource type="PackedScene" uid="uid://ct6lyucq2yibv" path="res://Scenes/Prefabs/pause_menu.tscn" id="10_5vjlm"]
+[ext_resource type="Texture2D" uid="uid://d1wyu2241x437" path="res://Assets/Textures/arkaplan.png" id="11_1bssr"]
+[ext_resource type="Texture2D" uid="uid://cfhugf1kwq4uj" path="res://Assets/Textures/cashier_in_the_city_of_cats_sahne1_bina.png" id="13_5pmb1"]
+[ext_resource type="Texture2D" uid="uid://c1405ifgannec" path="res://Assets/Textures/Adsız 320_202612270623_25537.png" id="14_6jlo1"]
+[ext_resource type="Texture2D" uid="uid://c6xyf1fkv1w4e" path="res://Assets/Spritesheet/CashierInTheCityOfCats_Sushi.png" id="14_i7ntp"]
+[ext_resource type="PackedScene" uid="uid://bfevv2nqn0ps8" path="res://Scenes/Prefabs/npc.tscn" id="14_xpj05"]
+[ext_resource type="Texture2D" uid="uid://735c3rdbw4b4" path="res://Assets/Textures/Adsız 320_202612081837_37888.png" id="15_jt6p5"]
+[ext_resource type="AudioStream" uid="uid://mr0ks5pym5ok" path="res://Assets/Sound/FX/minecraft-cat-meow.mp3" id="16_jt6p5"]
+[ext_resource type="Texture2D" uid="uid://bmkrqvuqtar1x" path="res://Assets/Textures/Adsız 320_202612081930_43219.png" id="18_5v11l"]
+[ext_resource type="Texture2D" uid="uid://buyt3kwsfrl1n" path="res://Assets/Textures/Adsız 320_202612270624_02354.png" id="18_07uvp"]
+[ext_resource type="Texture2D" uid="uid://bkwf1j7exc14u" path="res://Assets/Textures/Adsız 320_202612082000_56433.png" id="19_07uvp"]
+[ext_resource type="Texture2D" uid="uid://c0t1ufok2ojpy" path="res://Assets/Textures/otobus.png" id="20_6jlo1"]
+[ext_resource type="AudioStream" uid="uid://ci2gy6bm7u5am" path="res://Assets/Sound/FX/very-sad-meow-song.mp3" id="20_07uvp"]
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_3cagf"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_siisw"]
+load_path = "res://.godot/imported/tilesheet.png-58fee908bc884ade3a8b354fb4f2a7eb.ctex"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_5vjlm"]
+texture = SubResource("CompressedTexture2D_siisw")
+texture_region_size = Vector2i(64, 64)
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, 32, 32, 32, 32, -32, -32, -32)
+0:2/0 = 0
+0:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 16, -32, 16)
+0:2/0/physics_layer_0/polygon_0/one_way = true
+2:4/0 = 0
+2:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 0, -32, 0)
+4:0/0 = 0
+4:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
+4:1/0 = 0
+4:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
+5:0/0 = 0
+5:1/0 = 0
+2:5/0 = 0
+3:0/0 = 0
+3:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
+1:2/0 = 0
+2:2/0 = 0
+1:0/0 = 0
+2:0/0 = 0
+6:0/0 = 0
+7:0/0 = 0
+8:0/0 = 0
+9:0/0 = 0
+10:0/0 = 0
+11:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+3:1/0 = 0
+6:1/0 = 0
+7:1/0 = 0
+8:1/0 = 0
+9:1/0 = 0
+10:1/0 = 0
+11:1/0 = 0
+3:2/0 = 0
+4:2/0 = 0
+5:2/0 = 0
+6:2/0 = 0
+7:2/0 = 0
+8:2/0 = 0
+9:2/0 = 0
+10:2/0 = 0
+11:2/0 = 0
+0:3/0 = 0
+1:3/0 = 0
+2:3/0 = 0
+3:3/0 = 0
+4:3/0 = 0
+5:3/0 = 0
+6:3/0 = 0
+7:3/0 = 0
+8:3/0 = 0
+9:3/0 = 0
+10:3/0 = 0
+11:3/0 = 0
+0:4/0 = 0
+1:4/0 = 0
+3:4/0 = 0
+4:4/0 = 0
+5:4/0 = 0
+6:4/0 = 0
+7:4/0 = 0
+8:4/0 = 0
+9:4/0 = 0
+10:4/0 = 0
+11:4/0 = 0
+0:5/0 = 0
+1:5/0 = 0
+3:5/0 = 0
+4:5/0 = 0
+5:5/0 = 0
+6:5/0 = 0
+7:5/0 = 0
+8:5/0 = 0
+9:5/0 = 0
+10:5/0 = 0
+11:5/0 = 0
+12:5/0 = 0
+13:5/0 = 0
+5:6/0 = 0
+6:6/0 = 0
+7:6/0 = 0
+8:6/0 = 0
+9:6/0 = 0
+10:6/0 = 0
+11:6/0 = 0
+12:6/0 = 0
+13:6/0 = 0
+
+[sub_resource type="TileSet" id="TileSet_1bssr"]
+tile_size = Vector2i(64, 64)
+physics_layer_0/collision_layer = 1
+physics_layer_0/physics_material = SubResource("PhysicsMaterial_3cagf")
+sources/0 = SubResource("TileSetAtlasSource_5vjlm")
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_aksfc"]
+texture = ExtResource("6_5vjlm")
+texture_region_size = Vector2i(64, 64)
+0:5/0 = 0
+0:5/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, 0, 16, 0, 32, 32, -32, 32)
+0:0/0 = 0
+1:0/0 = 0
+2:0/0 = 0
+3:0/0 = 0
+4:0/0 = 0
+5:0/0 = 0
+5:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, -2.2578926, -32, 32, -32, 32, 32, -32, 32)
+6:0/0 = 0
+7:0/0 = 0
+8:0/0 = 0
+9:0/0 = 0
+10:0/0 = 0
+11:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+3:1/0 = 0
+4:1/0 = 0
+5:1/0 = 0
+5:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
+6:1/0 = 0
+7:1/0 = 0
+8:1/0 = 0
+9:1/0 = 0
+10:1/0 = 0
+11:1/0 = 0
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+3:2/0 = 0
+4:2/0 = 0
+5:2/0 = 0
+6:2/0 = 0
+7:2/0 = 0
+8:2/0 = 0
+9:2/0 = 0
+10:2/0 = 0
+11:2/0 = 0
+0:3/0 = 0
+1:3/0 = 0
+2:3/0 = 0
+3:3/0 = 0
+4:3/0 = 0
+5:3/0 = 0
+6:3/0 = 0
+7:3/0 = 0
+8:3/0 = 0
+9:3/0 = 0
+10:3/0 = 0
+11:3/0 = 0
+0:4/0 = 0
+1:4/0 = 0
+2:4/0 = 0
+3:4/0 = 0
+4:4/0 = 0
+5:4/0 = 0
+6:4/0 = 0
+7:4/0 = 0
+8:4/0 = 0
+9:4/0 = 0
+10:4/0 = 0
+11:4/0 = 0
+1:5/0 = 0
+2:5/0 = 0
+3:5/0 = 0
+4:5/0 = 0
+5:5/0 = 0
+6:5/0 = 0
+7:5/0 = 0
+8:5/0 = 0
+9:5/0 = 0
+10:5/0 = 0
+11:5/0 = 0
+12:5/0 = 0
+13:5/0 = 0
+5:6/0 = 0
+6:6/0 = 0
+7:6/0 = 0
+8:6/0 = 0
+9:6/0 = 0
+10:6/0 = 0
+11:6/0 = 0
+12:6/0 = 0
+13:6/0 = 0
+
+[sub_resource type="TileSet" id="TileSet_5pmb1"]
+tile_size = Vector2i(64, 64)
+physics_layer_0/collision_layer = 2
+sources/0 = SubResource("TileSetAtlasSource_aksfc")
+
+[node name="Level_01" type="Node2D" unique_id=250055998]
+script = ExtResource("1_6jlo1")
+
+[node name="LevelFinishDoor" parent="." unique_id=1298159857 instance=ExtResource("1_oqkjg")]
+z_index = 1
+position = Vector2(4636, 397)
+next_scene_path = "res://Scenes/Levels/Level_02.tscn"
+success_sfx = ExtResource("2_gw1is")
+failure_sfx = ExtResource("3_3cagf")
+
+[node name="MessageLabel" type="Label" parent="LevelFinishDoor" unique_id=1732165231]
+anchors_preset = -1
+anchor_left = 1.9710001
+anchor_top = 0.5
+anchor_right = 1.9710001
+anchor_bottom = 0.5
+offset_left = -241.0
+offset_top = -94.0
+offset_right = -66.0
+offset_bottom = -45.0
+grow_horizontal = 2
+grow_vertical = 2
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Player" parent="." unique_id=382966345 instance=ExtResource("2_pay8t")]
+z_index = 1
+position = Vector2(-1198, 418)
+
+[node name="Camera2D" type="Camera2D" parent="Player" unique_id=196397238]
+limit_left = -1577
+limit_top = -10000013
+limit_right = 9999275
+limit_bottom = 664
+limit_smoothed = true
+position_smoothing_enabled = true
+drag_left_margin = 0.4
+drag_top_margin = 0.4
+drag_right_margin = 0.4
+drag_bottom_margin = 0.4
+editor_draw_limits = true
+editor_draw_drag_margin = true
+
+[node name="Coins" type="Node2D" parent="." unique_id=256775902]
+
+[node name="Coin" parent="Coins" unique_id=881854544 instance=ExtResource("3_rrh80")]
+position = Vector2(1889, 458)
+coin_id = "Level1_Coin1"
+
+[node name="Level" type="Node2D" parent="." unique_id=1790261152]
+
+[node name="Ground" type="TileMapLayer" parent="Level" unique_id=392685192]
+use_parent_material = true
+tile_map_data = PackedByteArray("AAAAAAcAAAAAAAAAAAABAAcAAAAAAAAAAAACAAcAAAAAAAAAAAADAAcAAAAAAAAAAAAEAAcAAAAAAAAAAAAAAAkAAAAAAAAAAAABAAkAAAAAAAAAAAACAAkAAAAAAAAAAAADAAkAAAAAAAAAAAAEAAkAAAAAAAAAAAAEAAoAAAAAAAAAAAADAAoAAAAAAAAAAAACAAoAAAAAAAAAAAABAAoAAAAAAAAAAAABAAgAAAAAAAAAAAACAAgAAAAAAAAAAAADAAgAAAAAAAAAAAAEAAgAAAAAAAAAAAANAAcAAAAAAAAAAAANAAgAAAAAAAAAAAANAAkAAAAAAAAAAAANAAoAAAAAAAAAAAAOAAgAAAAAAAAAAAAOAAkAAAAAAAAAAAAOAAoAAAAAAAAAAAAPAAcAAAAAAAAAAAAPAAgAAAAAAAAAAAAPAAkAAAAAAAAAAAAQAAcAAAAAAAAAAAAQAAgAAAAAAAAAAAAQAAkAAAAAAAAAAAAQAAoAAAAAAAAAAAARAAkAAAAAAAAAAAASAAcAAAAAAAAAAAASAAgAAAAAAAAAAAASAAkAAAAAAAAAAAASAAoAAAAAAAAAAAATAAkAAAAAAAAAAAATAAoAAAAAAAAAAAAUAAcAAAAAAAAAAAAUAAgAAAAAAAAAAAAUAAkAAAAAAAAAAAAUAAoAAAAAAAAAAAAVAAkAAAAAAAAAAAAVAAoAAAAAAAAAAAAKAAoAAAAAAAAAAAALAAoAAAAAAAAAAAAMAAoAAAAAAAAAAAAFAAoAAAAAAAAAAAAGAAoAAAAAAAAAAAAHAAoAAAAAAAAAAAAIAAoAAAAAAAAAAAAJAAoAAAAAAAAAAAAMAAcAAAACAAQAAAD//woAAAAAAAAAAAD//wgAAAAAAAAAAAD//wcAAAAAAAAAAAAWAAcAAAAAAAAAAAAWAAgAAAAAAAAAAAAYAAcAAAAAAAAAAAAWAAkAAAAAAAAAAAAWAAoAAAAAAAAAAAAXAAoAAAAAAAAAAAAXAAkAAAAAAAAAAAAYAAgAAAAAAAAAAAAYAAkAAAAAAAAAAAAYAAoAAAAAAAAAAAAEAAYAAAAAAAAAAAADAAYAAAAAAAAAAAAZAAcAAAAAAAAAAAAOAAcAAAAAAAAAAAAPAAoAAAAAAAAAAAARAAoAAAAAAAAAAAAZAAgAAAAAAAAAAAAZAAkAAAAAAAAAAAAZAAoAAAAAAAAAAAAaAAkAAAAAAAAAAAAdAAoAAAAAAAAAAAAaAAoAAAAAAAAAAAAjAAcAAAAAAAAAAAAhAAoAAAAAAAAAAAAiAAgAAAAAAAAAAAAiAAkAAAAAAAAAAAAiAAoAAAAAAAAAAAAjAAoAAAAAAAAAAAAjAAkAAAAAAAAAAAAjAAgAAAAAAAAAAAAkAAcAAAAAAAAAAAAlAAcAAAAAAAAAAAAmAAcAAAAAAAAAAAAnAAcAAAAAAAAAAAAkAAgAAAAAAAAAAAAkAAkAAAAAAAAAAAAkAAoAAAAAAAAAAAAlAAoAAAAAAAAAAAAlAAkAAAAAAAAAAAAlAAgAAAAAAAAAAAAmAAgAAAAAAAAAAAAmAAkAAAAAAAAAAAAmAAoAAAAAAAAAAAAnAAoAAAAAAAAAAAAnAAkAAAAAAAAAAAAnAAgAAAAAAAAAAAAoAAoAAAAAAAAAAAAoAAkAAAAAAAAAAAAoAAgAAAAAAAAAAAAoAAcAAAAAAAAAAAANAAYAAAACAAUAAAAWAAYAAAACAAUAAAAGAAUAAAACAAQAAAAdAAkAAAAAAAAAAAAeAAoAAAAAAAAAAAAfAAoAAAAAAAAAAAAgAAkAAAAAAAAAAAAgAAoAAAAAAAAAAAAcAAoAAAAAAAAAAAAbAAoAAAAAAAAAAAAhAAkAAAAAAAAAAAAhAAgAAAAAAAAAAAAiAAcAAAAAAAAAAAAhAAcAAAACAAUAAAAjAAYAAAACAAUAAAAJAAQAAAACAAQAAAAAAAoAAAAAAAAAAAAAAAgAAAAAAAAAAAD//wkAAAAAAAAAAAD+/wcAAAAAAAAAAAD9/wcAAAAAAAAAAAD8/wcAAAAAAAAAAAD7/wcAAAAAAAAAAAD6/wcAAAAAAAAAAAD5/wcAAAAAAAAAAAD4/wcAAAAAAAAAAAD3/wcAAAAAAAAAAAD+/wgAAAAAAAAAAAD9/wgAAAAAAAAAAAD8/wgAAAAAAAAAAAD7/wgAAAAAAAAAAAD6/wgAAAAAAAAAAAD5/wgAAAAAAAAAAAD4/wgAAAAAAAAAAAD3/wgAAAAAAAAAAAD+/wkAAAAAAAAAAAD9/wkAAAAAAAAAAAD8/wkAAAAAAAAAAAD7/wkAAAAAAAAAAAD6/wkAAAAAAAAAAAD5/wkAAAAAAAAAAAD4/wkAAAAAAAAAAAD3/wkAAAAAAAAAAAD+/woAAAAAAAAAAAD9/woAAAAAAAAAAAD8/woAAAAAAAAAAAD7/woAAAAAAAAAAAD6/woAAAAAAAAAAAD5/woAAAAAAAAAAAD4/woAAAAAAAAAAAD3/woAAAAAAAAAAAD2/wcAAAAAAAAAAAD2/wgAAAAAAAAAAAD2/wkAAAAAAAAAAAD2/woAAAAAAAAAAAD1/woAAAAAAAAAAAD1/wkAAAAAAAAAAAD1/wgAAAAAAAAAAAD1/wcAAAAAAAAAAAD0/wcAAAAAAAAAAAD0/wgAAAAAAAAAAAD0/wkAAAAAAAAAAAD0/woAAAAAAAAAAADz/woAAAAAAAAAAADz/wkAAAAAAAAAAADz/wgAAAAAAAAAAADz/wcAAAAAAAAAAADy/wcAAAAAAAAAAADy/wgAAAAAAAAAAADy/wkAAAAAAAAAAADy/woAAAAAAAAAAAARAAgAAAAAAAAAAAARAAcAAAAAAAAAAAATAAgAAAAAAAAAAAATAAcAAAAAAAAAAAAVAAgAAAAAAAAAAAAVAAcAAAAAAAAAAAAXAAgAAAAAAAAAAAAXAAcAAAAAAAAAAADx/wcAAAAAAAAAAADw/wcAAAAAAAAAAADv/wcAAAAAAAAAAADu/wcAAAAAAAAAAADt/wcAAAAAAAAAAADs/wcAAAAAAAAAAADr/wcAAAAAAAAAAADq/wcAAAAAAAAAAADp/wcAAAAAAAAAAADo/wcAAAAAAAAAAADn/wcAAAAAAAAAAADn/wgAAAAAAAAAAADn/wkAAAAAAAAAAADo/wkAAAAAAAAAAADp/wkAAAAAAAAAAADq/wkAAAAAAAAAAADr/wkAAAAAAAAAAADs/wkAAAAAAAAAAADt/wkAAAAAAAAAAADu/wkAAAAAAAAAAADv/wkAAAAAAAAAAADw/wkAAAAAAAAAAADw/wgAAAAAAAAAAADx/wgAAAAAAAAAAADv/wgAAAAAAAAAAADu/wgAAAAAAAAAAADt/wgAAAAAAAAAAADs/wgAAAAAAAAAAADr/wgAAAAAAAAAAADq/wgAAAAAAAAAAADp/wgAAAAAAAAAAADo/wgAAAAAAAAAAADn/woAAAAAAAAAAADo/woAAAAAAAAAAADp/woAAAAAAAAAAADq/woAAAAAAAAAAADr/woAAAAAAAAAAADs/woAAAAAAAAAAADt/woAAAAAAAAAAADu/woAAAAAAAAAAADv/woAAAAAAAAAAADw/woAAAAAAAAAAADx/woAAAAAAAAAAADx/wkAAAAAAAAAAADm/wcAAAAAAAAAAADl/wcAAAAAAAAAAADk/wcAAAAAAAAAAADj/wcAAAAAAAAAAADj/wYAAAAAAAAAAADj/wUAAAAAAAAAAADj/wQAAAAAAAAAAADj/wMAAAAAAAAAAADj/wIAAAAAAAAAAADj/wEAAAAAAAAAAADj/wAAAAAAAAAAAADj////AAAAAAAAAADj//7/AAAAAAAAAAD//wYAAAACAAUAAAApAAcAAAAAAAAAAAAqAAcAAAAAAAAAAAAqAAgAAAAAAAAAAAArAAgAAAAAAAAAAAApAAgAAAAAAAAAAAApAAkAAAAAAAAAAAApAAoAAAAAAAAAAAAqAAoAAAAAAAAAAAAqAAkAAAAAAAAAAAArAAkAAAAAAAAAAAArAAoAAAAAAAAAAAArAAcAAAAAAAAAAAAsAAcAAAAAAAAAAAAsAAgAAAAAAAAAAAAsAAkAAAAAAAAAAAAsAAoAAAAAAAAAAAAtAAcAAAAAAAAAAAAtAAgAAAAAAAAAAAAtAAkAAAAAAAAAAAAtAAoAAAAAAAAAAAAuAAoAAAAAAAAAAAAuAAkAAAAAAAAAAAAuAAgAAAAAAAAAAAAuAAcAAAAAAAAAAAAvAAcAAAAAAAAAAAAvAAgAAAAAAAAAAAAvAAkAAAAAAAAAAAAwAAkAAAAAAAAAAAAwAAoAAAAAAAAAAAAxAAkAAAAAAAAAAAAxAAgAAAAAAAAAAAAwAAgAAAAAAAAAAAAwAAcAAAAAAAAAAAAxAAcAAAAAAAAAAAAxAAoAAAAAAAAAAAAvAAoAAAAAAAAAAAAyAAoAAAAAAAAAAAAyAAkAAAAAAAAAAAAyAAgAAAAAAAAAAAAyAAcAAAAAAAAAAAAzAAcAAAAAAAAAAAAzAAgAAAAAAAAAAAAzAAkAAAAAAAAAAAAzAAoAAAAAAAAAAAA0AAoAAAAAAAAAAAA1AAoAAAAAAAAAAAA1AAkAAAAAAAAAAAA0AAkAAAAAAAAAAAA0AAgAAAAAAAAAAAA0AAcAAAAAAAAAAAA1AAcAAAAAAAAAAAA1AAgAAAAAAAAAAAA2AAoAAAAAAAAAAAA2AAkAAAAAAAAAAAA2AAgAAAAAAAAAAAA2AAcAAAAAAAAAAAA3AAcAAAAAAAAAAAA3AAgAAAAAAAAAAAA3AAkAAAAAAAAAAAA3AAoAAAAAAAAAAAA4AAoAAAAAAAAAAAA4AAkAAAAAAAAAAAA4AAgAAAAAAAAAAAA4AAcAAAAAAAAAAAA5AAgAAAAAAAAAAAA5AAkAAAAAAAAAAAA5AAcAAAAAAAAAAAA5AAoAAAAAAAAAAAA6AAoAAAAAAAAAAAA6AAkAAAAAAAAAAAA6AAgAAAAAAAAAAAA6AAcAAAAAAAAAAAA7AAcAAAAAAAAAAAA7AAgAAAAAAAAAAAA7AAkAAAAAAAAAAAA7AAoAAAAAAAAAAAA8AAoAAAAAAAAAAAA8AAkAAAAAAAAAAAA8AAgAAAAAAAAAAAA8AAcAAAAAAAAAAAA9AAcAAAAAAAAAAAA9AAgAAAAAAAAAAAA9AAkAAAAAAAAAAAA9AAoAAAAAAAAAAAA+AAoAAAAAAAAAAAA+AAkAAAAAAAAAAAA+AAgAAAAAAAAAAAA+AAcAAAAAAAAAAAA/AAcAAAAAAAAAAAA/AAgAAAAAAAAAAAA/AAkAAAAAAAAAAAA/AAoAAAAAAAAAAABAAAoAAAAAAAAAAABAAAkAAAAAAAAAAABAAAgAAAAAAAAAAABAAAcAAAAAAAAAAABBAAcAAAAAAAAAAABBAAgAAAAAAAAAAABBAAkAAAAAAAAAAABBAAoAAAAAAAAAAABCAAoAAAAAAAAAAABCAAkAAAAAAAAAAABCAAgAAAAAAAAAAABCAAcAAAAAAAAAAABDAAcAAAAAAAAAAABEAAcAAAAAAAAAAABFAAcAAAAAAAAAAABGAAcAAAAAAAAAAABHAAcAAAAAAAAAAABHAAgAAAAAAAAAAABHAAkAAAAAAAAAAABHAAoAAAAAAAAAAABGAAoAAAAAAAAAAABFAAoAAAAAAAAAAABEAAoAAAAAAAAAAABDAAoAAAAAAAAAAABDAAgAAAAAAAAAAABEAAgAAAAAAAAAAABFAAgAAAAAAAAAAABGAAgAAAAAAAAAAABGAAkAAAAAAAAAAABFAAkAAAAAAAAAAABEAAkAAAAAAAAAAABDAAkAAAAAAAAAAABIAAcAAAAAAAAAAABIAAgAAAAAAAAAAABIAAkAAAAAAAAAAABIAAoAAAAAAAAAAABJAAoAAAAAAAAAAABJAAkAAAAAAAAAAABJAAgAAAAAAAAAAABJAAcAAAAAAAAAAABNAAYAAAAAAAAAAABNAAUAAAAAAAAAAABNAAQAAAAAAAAAAABNAAMAAAAAAAAAAABNAAIAAAAAAAAAAABKAAcAAAAAAAAAAABLAAcAAAAAAAAAAABMAAcAAAAAAAAAAABNAAcAAAAAAAAAAABNAAgAAAAAAAAAAABMAAgAAAAAAAAAAABLAAgAAAAAAAAAAABKAAgAAAAAAAAAAABKAAkAAAAAAAAAAABLAAkAAAAAAAAAAABMAAkAAAAAAAAAAABNAAkAAAAAAAAAAABNAAoAAAAAAAAAAABMAAoAAAAAAAAAAABLAAoAAAAAAAAAAABKAAoAAAAAAAAAAABOAAIAAAAAAAAAAABOAAMAAAAAAAAAAABOAAQAAAAAAAAAAABOAAUAAAAAAAAAAABOAAYAAAAAAAAAAABOAAcAAAAAAAAAAABOAAgAAAAAAAAAAABOAAkAAAAAAAAAAABOAAoAAAAAAAAAAABPAAoAAAAAAAAAAABPAAkAAAAAAAAAAABPAAgAAAAAAAAAAABPAAcAAAAAAAAAAABPAAYAAAAAAAAAAABPAAUAAAAAAAAAAABPAAQAAAAAAAAAAABPAAMAAAAAAAAAAABPAAIAAAAAAAAAAABPAAEAAAAAAAAAAABOAAEAAAAAAAAAAABNAAEAAAAAAAAAAABNAAAAAAAAAAAAAABOAAAAAAAAAAAAAABPAAAAAAAAAAAAAABPAP//AAAAAAAAAABOAP//AAAAAAAAAABNAP//AAAAAAAAAABNAP7/AAAAAAAAAABOAP7/AAAAAAAAAABPAP7/AAAAAAAAAABPAP3/AAAAAAAAAABOAP3/AAAAAAAAAABNAP3/AAAAAAAAAABQAP3/AAAAAAAAAABQAP7/AAAAAAAAAABQAP//AAAAAAAAAABQAAAAAAAAAAAAAABQAAEAAAAAAAAAAABQAAIAAAAAAAAAAABQAAMAAAAAAAAAAABQAAQAAAAAAAAAAABQAAUAAAAAAAAAAABQAAYAAAAAAAAAAABQAAcAAAAAAAAAAABQAAgAAAAAAAAAAABQAAkAAAAAAAAAAABQAAoAAAAAAAAAAABRAAoAAAAAAAAAAABRAAkAAAAAAAAAAABRAAgAAAAAAAAAAABRAAcAAAAAAAAAAABRAAYAAAAAAAAAAABRAAUAAAAAAAAAAABRAAQAAAAAAAAAAABRAAMAAAAAAAAAAABRAAIAAAAAAAAAAABRAAEAAAAAAAAAAABRAAAAAAAAAAAAAABRAP//AAAAAAAAAABRAP7/AAAAAAAAAABRAP3/AAAAAAAAAABSAP3/AAAAAAAAAABSAP7/AAAAAAAAAABSAP//AAAAAAAAAABSAAAAAAAAAAAAAABSAAEAAAAAAAAAAABSAAIAAAAAAAAAAABSAAMAAAAAAAAAAABSAAQAAAAAAAAAAABSAAUAAAAAAAAAAABSAAYAAAAAAAAAAABSAAcAAAAAAAAAAABSAAgAAAAAAAAAAABSAAkAAAAAAAAAAABSAAoAAAAAAAAAAABTAAoAAAAAAAAAAABTAAkAAAAAAAAAAABTAAgAAAAAAAAAAABTAAcAAAAAAAAAAABTAAYAAAAAAAAAAABTAAUAAAAAAAAAAABTAAQAAAAAAAAAAABTAAMAAAAAAAAAAABTAAIAAAAAAAAAAABTAAEAAAAAAAAAAABTAAAAAAAAAAAAAABTAP//AAAAAAAAAABTAP7/AAAAAAAAAABTAP3/AAAAAAAAAABTAPz/AAAAAAAAAABSAPz/AAAAAAAAAABRAPz/AAAAAAAAAABQAPz/AAAAAAAAAABPAPz/AAAAAAAAAABOAPz/AAAAAAAAAABNAPz/AAAAAAAAAAA=")
+tile_set = SubResource("TileSet_1bssr")
+
+[node name="Traps" type="TileMapLayer" parent="Level" unique_id=308352179 groups=["Traps"]]
+use_parent_material = true
+tile_map_data = PackedByteArray("AAAMAAkAAAAFAAEAAAALAAkAAAAFAAEAAAAKAAkAAAAFAAEAAAAJAAkAAAAFAAEAAAAIAAkAAAAFAAEAAAAHAAkAAAAFAAEAAAAGAAkAAAAFAAEAAAAFAAkAAAAFAAEAAAAaAAgAAAAAAAUAAAAdAAgAAAAAAAUAAAAgAAgAAAAAAAUAAAAFAAgAAAAFAAAAAAAGAAgAAAAFAAAAAAAHAAgAAAAFAAAAAAAIAAgAAAAFAAAAAAAJAAgAAAAFAAAAAAAKAAgAAAAFAAAAAAALAAgAAAAFAAAAAAAMAAgAAAAFAAAAAAA=")
+tile_set = SubResource("TileSet_5pmb1")
+
+[node name="SpawnPoint" type="Marker2D" parent="Level" unique_id=1591847469]
+unique_name_in_owner = true
+position = Vector2(-1167, 410)
+
+[node name="FromLevel2" type="Marker2D" parent="Level" unique_id=675901520]
+unique_name_in_owner = true
+position = Vector2(4264, 386)
+
+[node name="PauseMenu" parent="." unique_id=790993279 instance=ExtResource("10_5vjlm")]
+
+[node name="Arkaplan2" type="Sprite2D" parent="." unique_id=979285501]
+z_index = -1
+position = Vector2(462.00024, 227.00002)
+scale = Vector2(0.4308083, 0.43080822)
+texture = ExtResource("11_1bssr")
+
+[node name="Arkaplan" type="Sprite2D" parent="Arkaplan2" unique_id=1236652485]
+z_index = -1
+position = Vector2(7530.0313, -3.6269531)
+scale = Vector2(1.0000001, 1)
+texture = ExtResource("11_1bssr")
+
+[node name="CashierInTheCityOfCatsSahne1Bina" type="Sprite2D" parent="." unique_id=819460880]
+position = Vector2(-1389, 110.00001)
+scale = Vector2(0.3866229, 0.38662288)
+texture = ExtResource("13_5pmb1")
+
+[node name="NPC" parent="." unique_id=100303563 instance=ExtResource("14_xpj05")]
+position = Vector2(-1126, 397)
+npc_texture = ExtResource("14_i7ntp")
+pose_names = Array[String](["Normal", "Happy2"])
+pose_textures = Array[Texture2D]([ExtResource("15_jt6p5"), ExtResource("14_6jlo1")])
+npc_name = "Sushi"
+dialogue_lines = Array[String]([" Selam dostum, gene işe geç mi kaldın?", "AynEEEeen yaaa.", "Umarım patronun seni yemez bro.", " Umarım dostum.", "Bu arada sen kimdin?", "Adım Sushi.", " Tamam Sushi!", "Bu arada...", "İşe gitmek için W A D ile hareket edebilirsin.", "Ayrıca yanlış bir şey yaparsan 'R' ile bunu geri alabilirsin.", "Anladın mı? "])
+dialogue_speakers = Array[String](["NPC", "Oyuncu", "NPC", "Oyuncu", "Oyuncu", "NPC", "Oyuncu", "NPC", "NPC", "NPC", "NPC"])
+dialogue_poses = Array[String](["Normal", "Normal", "Normal", "Normal", "Normal", "Normal", "Normal", "Normal", "Normal", "Normal"])
+dialogue_player_poses = Array[String](["Normal", "Normal", "Normal", "Normal", "Normal", "Normal", "Normal", "Normal", "Normal", "Normal", "Normal"])
+hide_name_initially = true
+reveal_name_in_main_line = 5
+reveal_name_in_branch_1 = 0
+reveal_name_in_branch_2 = 0
+dialogue_sounds = Array[AudioStream]([ExtResource("16_jt6p5"), null, ExtResource("16_jt6p5"), null, null, ExtResource("16_jt6p5"), ExtResource("16_jt6p5"), null, null])
+has_dialogue_choice = true
+choice_after_line = 11
+choice_1_lines = Array[String](["Vaay ne kadar da zekisin!", "O zaman sonra görüşürüz.", "Görüşürüz Sushi."])
+choice_1_speakers = Array[String](["NPC", "NPC", "Oyuncu"])
+choice_1_poses = Array[String](["Normal", "Normal", "Normal"])
+choice_1_sounds = Array[AudioStream]([ExtResource("16_jt6p5"), null, null])
+choice_2_lines = Array[String](["Nasıl hayır?", "Bu kadar basit bir şeyi anlamadığına göre oyun oynamaktan beynin erimiş olmalı.", "Dostum bilgisayarın başından kalk ve beynini çalıştıracak birşeyler yap!! AHHAHAAAAAA", "..."])
+choice_2_speakers = Array[String](["NPC", "NPC", "NPC", "Oyuncu"])
+choice_2_poses = Array[String](["Normal", "Happy2", "Happy2", "Happy2"])
+choice_2_player_poses = Array[String](["Normal", "Angry", "Angry", "Angry"])
+choice_2_sounds = Array[AudioStream]([ExtResource("16_jt6p5"), null, null, null])
+npc_id = "Sushi"
+choice_1_is_correct = false
+choice_2_is_wrong = false
+reward_speakers = Array[String](["NPC"])
+
+[node name="NPC2" parent="." unique_id=966469269 instance=ExtResource("14_xpj05")]
+position = Vector2(249, 333)
+npc_texture = ExtResource("14_i7ntp")
+pose_names = Array[String](["Normal", "Eat", "Sad"])
+pose_textures = Array[Texture2D]([ExtResource("15_jt6p5"), ExtResource("18_5v11l"), ExtResource("19_07uvp")])
+npc_name = "Sushi"
+dialogue_lines = Array[String](["MMMMMmmm biri bu suya yemek bırakmış!!", "..."])
+dialogue_speakers = Array[String](["NPC", "Oyuncu"])
+dialogue_poses = Array[String](["Eat", "Eat"])
+dialogue_sounds = Array[AudioStream]([ExtResource("16_jt6p5"), null])
+has_dialogue_choice = true
+choice_1_text = "IYYY İĞRENÇÇ"
+choice_2_text = "Bende yiyebilir miyim?"
+choice_after_line = 2
+choice_1_lines = Array[String](["Ben mi?", "Ben mi iğrençim?", "Çok kabasın.", "Senin de kalbin iğrenç."])
+choice_1_speakers = Array[String](["NPC", "NPC", "NPC", "NPC"])
+choice_1_poses = Array[String](["Sad", "Sad", "Sad", "Sad"])
+choice_1_sounds = Array[AudioStream]([ExtResource("20_07uvp"), null, null, null])
+choice_2_lines = Array[String](["Hayır hayır sen bu balıkları yiyemezsin.", "Onlar seni yer."])
+choice_2_speakers = Array[String](["NPC", "NPC"])
+choice_2_poses = Array[String](["Eat", "Eat"])
+choice_2_sounds = Array[AudioStream]([ExtResource("16_jt6p5"), null])
+npc_id = "Sushi"
+choice_1_is_correct = false
+choice_1_is_wrong = true
+choice_2_is_correct = true
+choice_2_is_wrong = false
+
+[node name="NPC3" parent="." unique_id=948464521 instance=ExtResource("14_xpj05")]
+position = Vector2(1564, 397)
+npc_texture = ExtResource("14_i7ntp")
+pose_names = Array[String](["Normal", "Sad", "Happy"])
+pose_textures = Array[Texture2D]([ExtResource("15_jt6p5"), ExtResource("19_07uvp"), ExtResource("18_07uvp")])
+npc_name = "Sushi"
+dialogue_lines = Array[String](["Gene selam.", "Az önce burada bir adam öldü.", "Gerçekten çok trajik bir ölümdü.", "Adam bir anda küle dönüştü ve tozları rüzgarda uçup gitti!!!", "Neyse çok üzülmedim.", "O adamı hiç sevmiyordum.", "Çünkü...", "(Bu kedi boş konuşuyor, ne yapsam?)"])
+dialogue_speakers = Array[String](["NPC", "NPC", "NPC", "NPC", "NPC", "NPC", "NPC", "Oyuncu"])
+dialogue_poses = Array[String](["Normal", "Normal", "Normal", "Normal", "Normal", "Normal", "Normal", "Normal"])
+dialogue_sounds = Array[AudioStream]([ExtResource("16_jt6p5"), null, ExtResource("16_jt6p5"), null, null, ExtResource("16_jt6p5"), null, null])
+has_dialogue_choice = true
+choice_1_text = "(Konuşmasına izin ver)"
+choice_2_text = "KAPA ÇENENİ"
+choice_after_line = 8
+choice_1_lines = Array[String](["Bir keresinde o adam kuyruğumu çekmişti!", "Eeee?", "Ne eee?", "Bu kadar mı?", "Evet ne olmasını bekliyordun başka?", "Kuyruğunu çektiği için mi ölmesine sevindin?", "Aynen!! ", "... (Bu kindarlık karşısında diyecek bir şey bulamazsın.)"])
+choice_1_speakers = Array[String](["NPC", "Oyuncu", "NPC", "Oyuncu", "NPC", "Oyuncu", "NPC", "Oyuncu"])
+choice_1_poses = Array[String](["Normal", "Normal", "Normal", "Normal", "Normal", "Normal", "Happy", "Happy"])
+choice_1_sounds = Array[AudioStream]([null])
+choice_2_lines = Array[String](["...."])
+choice_2_speakers = Array[String](["NPC"])
+choice_2_poses = Array[String](["Sad"])
+npc_id = "Sushi"
+
+[node name="NPC4" parent="." unique_id=936432897 instance=ExtResource("14_xpj05")]
+position = Vector2(4001, 396)
+npc_texture = ExtResource("14_i7ntp")
+pose_names = Array[String](["Normal", "Sad"])
+pose_textures = Array[Texture2D]([ExtResource("15_jt6p5"), ExtResource("19_07uvp")])
+npc_name = "Sushi"
+dialogue_lines = Array[String](["Selam!", "Enayinin biri otobüs biletini yere düşürmüş, artık benim oldu!!"])
+dialogue_speakers = Array[String](["NPC", "NPC"])
+dialogue_poses = Array[String](["Normal", "Normal"])
+dialogue_sounds = Array[AudioStream]([ExtResource("16_jt6p5"), null])
+has_dialogue_choice = true
+choice_1_text = "Banane"
+choice_2_text = "BU HARİKAAA!!!!"
+choice_after_line = 2
+choice_1_lines = Array[String](["Çok sıkıcısın."])
+choice_1_poses = Array[String](["Sad"])
+choice_1_sounds = Array[AudioStream]([null])
+choice_2_lines = Array[String](["DİMİ?!?!?!"])
+choice_2_speakers = Array[String](["NPC"])
+choice_2_poses = Array[String](["Normal"])
+choice_2_sounds = Array[AudioStream]([ExtResource("16_jt6p5")])
+npc_id = "Sushi"
+choice_1_is_correct = false
+choice_1_is_wrong = true
+choice_2_is_correct = true
+choice_2_is_wrong = false
+is_final_encounter = true
+reward_lines = Array[String](["Al dostum, bunu sana veriyorum.", "VAAAY TEŞEKKÜRLER!"])
+reward_speakers = Array[String](["NPC", "Oyuncu"])
+reward_poses = Array[String](["Normal", "Normal"])
+reward_player_poses = Array[String](["Normal", "Happy"])
+reward_sounds = Array[AudioStream]([ExtResource("16_jt6p5"), null])
+reject_lines = Array[String](["Ne oldu?", "Neden biletime öyle bakıyorsun?", "Bu bilet benim, git başımdan!!"])
+reject_speakers = Array[String](["NPC", "NPC", "NPC"])
+reject_poses = Array[String](["Normal", "Normal", "Normal"])
+reject_sounds = Array[AudioStream]([null, ExtResource("16_jt6p5"), null])
+
+[node name="NPC5" parent="." unique_id=1288754821 instance=ExtResource("14_xpj05")]
+position = Vector2(2719, 398)
+npc_texture = ExtResource("14_i7ntp")
+pose_names = Array[String](["Normal", "Sad", "Happy2"])
+pose_textures = Array[Texture2D]([ExtResource("15_jt6p5"), ExtResource("19_07uvp"), ExtResource("14_6jlo1")])
+npc_name = "Sushi"
+dialogue_lines = Array[String](["Neden her yerde karşıma çıkıyorsun?", "Beni mi takip ediyorsun?", "BENLE ARKADAŞ MI OLMAK İSTİYORSUN YOKSA?!?!?!?!?!?!?!"])
+dialogue_speakers = Array[String](["NPC", "NPC", "NPC"])
+dialogue_poses = Array[String](["Normal", "Normal", "Normal"])
+has_dialogue_choice = true
+choice_after_line = 3
+choice_1_lines = Array[String](["HAHAHA ÜZGÜNÜM EZİKLERLE ARKADAŞ OLMUYORUM.", "..."])
+choice_1_speakers = Array[String](["NPC", "Oyuncu"])
+choice_1_poses = Array[String](["Happy2", "Happy2"])
+choice_1_player_poses = Array[String](["Angry", "Angry"])
+choice_2_lines = Array[String](["Zaten ben de senden hoşlanmamıştım."])
+choice_2_speakers = Array[String](["NPC"])
+choice_2_poses = Array[String](["Sad"])
+npc_id = "Sushi"
+
+[node name="Otobus" type="Sprite2D" parent="." unique_id=1466343557]
+position = Vector2(4395, 364.00003)
+scale = Vector2(0.13435829, 0.13435829)
+texture = ExtResource("20_6jlo1")
+
+[node name="UserInterface" parent="." unique_id=1022387492 instance=ExtResource("9_3dt7p")]

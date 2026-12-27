@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://mlphj6l8tp0a"
+path="res://.godot/imported/Romantic Meme Sound Effect.mp3-2baf424e9c2289aa483ec70cf0c0eb58.mp3str"
+
+[deps]
+
+source_file="res://Assets/Sound/FX/Romantic Meme Sound Effect.mp3"
+dest_files=["res://.godot/imported/Romantic Meme Sound Effect.mp3-2baf424e9c2289aa483ec70cf0c0eb58.mp3str"]
+
+[params]
+
+loop=true
+loop_offset=0.0
+bpm=0.0
+beat_count=0
+bar_beats=4

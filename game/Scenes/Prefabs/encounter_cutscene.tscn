@@ -1,0 +1,117 @@
+[gd_scene format=3 uid="uid://c7vmearp0mlo4"]
+
+[ext_resource type="Script" uid="uid://0rxyameu4lfk" path="res://Scripts/encounter_cutscene.gd" id="1_275fu"]
+[ext_resource type="Texture2D" uid="uid://de73mqv4mnoel" path="res://Assets/Textures/cashier_in_the_city_of_cats_intro/1.jpg" id="3_81b1j"]
+[ext_resource type="FontFile" uid="uid://b4hg8jt1vtuie" path="res://Assets/Fonts/KGThisIsNotGoodbye.ttf" id="10_yr1dj"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_3gl2s"]
+bg_color = Color(0, 0, 0, 0.93333334)
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+
+[sub_resource type="SystemFont" id="SystemFont_1ifkm"]
+subpixel_positioning = 0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_tky4j"]
+bg_color = Color(0.18039216, 0.34117648, 0.20392157, 1)
+skew = Vector2(0.095, 0.07)
+border_width_left = 8
+border_width_top = 3
+border_color = Color(1, 1, 1, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+corner_detail = 20
+shadow_size = 4
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_s0ukt"]
+bg_color = Color(0.7764706, 0.101960786, 0.101960786, 1)
+skew = Vector2(0.095, 0.07)
+border_width_left = 8
+border_width_top = 3
+border_color = Color(1, 1, 1, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+shadow_size = 4
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_adgme"]
+bg_color = Color(0.18039216, 0.34117648, 0.20392157, 0.7254902)
+skew = Vector2(0.095, 0.07)
+border_width_left = 8
+border_width_top = 3
+border_color = Color(1, 1, 1, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+shadow_size = 4
+
+[node name="Intro" type="CanvasLayer" unique_id=2079142498]
+script = ExtResource("1_275fu")
+
+[node name="Background" type="TextureRect" parent="." unique_id=1690021746]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("3_81b1j")
+
+[node name="StoryPanel" type="Panel" parent="." unique_id=1980490903]
+anchors_preset = -1
+anchor_top = 0.82500005
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_3gl2s")
+
+[node name="StoryLabel" type="RichTextLabel" parent="StoryPanel" unique_id=1559510868]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 36.0
+offset_top = 14.399963
+offset_right = -133.0
+offset_bottom = -12.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/normal_font = SubResource("SystemFont_1ifkm")
+theme_override_font_sizes/normal_font_size = 20
+
+[node name="SkipButton" type="Button" parent="." unique_id=1557748311]
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -99.0
+offset_top = -60.0
+offset_right = -12.0
+offset_bottom = -11.0
+grow_horizontal = 0
+grow_vertical = 0
+theme_override_fonts/font = ExtResource("10_yr1dj")
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxFlat_tky4j")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_s0ukt")
+theme_override_styles/hover = SubResource("StyleBoxFlat_adgme")
+text = "Atla"
+
+[node name="Label" type="Label" parent="." unique_id=2129029775]
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 1030.0
+offset_top = -108.0
+offset_right = 1139.0
+offset_bottom = -89.0
+grow_vertical = 0
+theme_override_fonts/font = ExtResource("10_yr1dj")
+theme_override_font_sizes/font_size = 12
+text = "BOŞLUK ile devam et"

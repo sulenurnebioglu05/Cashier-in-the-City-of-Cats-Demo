@@ -1,0 +1,65 @@
+[gd_scene format=3 uid="uid://bnngk43tmnadv"]
+
+[ext_resource type="Script" uid="uid://c4lbmas0m00eb" path="res://Scripts/user_interface.gd" id="1_3hlpj"]
+[ext_resource type="Script" uid="uid://domyi75bwl5ad" path="res://Scripts/GameUI.gd" id="1_pd0t6"]
+[ext_resource type="Texture2D" uid="uid://b0cvg665hixip" path="res://Assets/Textures/bilet.png" id="3_87l8r"]
+[ext_resource type="FontFile" uid="uid://b4hg8jt1vtuie" path="res://Assets/Fonts/KGThisIsNotGoodbye.ttf" id="5_3gu0w"]
+
+[node name="UserInterface" type="CanvasLayer" unique_id=1022387492 groups=["hud"]]
+script = ExtResource("1_3hlpj")
+
+[node name="GameUI" type="Control" parent="." unique_id=1800453507]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 128.0
+offset_top = -48.0
+offset_right = 128.0
+offset_bottom = -48.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_pd0t6")
+
+[node name="Score" type="Control" parent="GameUI" unique_id=101426850]
+unique_name_in_owner = true
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="ScoreTexture" type="TextureRect" parent="GameUI/Score" unique_id=1234665380]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = -129.0
+offset_top = 35.0
+offset_right = -29.0
+offset_bottom = 135.0
+texture = ExtResource("3_87l8r")
+stretch_mode = 4
+
+[node name="ScoreLabel" type="Label" parent="GameUI/Score" unique_id=665975394]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = -40.0
+offset_top = 64.0
+offset_right = 5.0
+offset_bottom = 114.0
+theme_override_colors/font_color = Color(0.79607844, 0.67058825, 0.3882353, 1)
+theme_override_colors/font_outline_color = Color(0.047058824, 0.039215688, 0.02745098, 1)
+theme_override_constants/outline_size = 10
+theme_override_fonts/font = ExtResource("5_3gu0w")
+theme_override_font_sizes/font_size = 32
+text = "x 3"
+
+[node name="TimeLabel" type="Label" parent="." unique_id=805642182]
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -183.0
+offset_right = -29.0
+offset_bottom = 46.0
+grow_horizontal = 0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("5_3gu0w")
+theme_override_font_sizes/font_size = 30
+text = "Süre: 02:30"

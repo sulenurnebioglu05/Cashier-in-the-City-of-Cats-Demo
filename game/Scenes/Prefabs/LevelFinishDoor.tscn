@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://cyti38f0lagf2"]
+
+[ext_resource type="Script" uid="uid://dlsrb11rgmv50" path="res://Scripts/LevelFinishDoor.gd" id="1_bto8y"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_34g1n"]
+size = Vector2(66, 80)
+
+[node name="LevelFinishDoor" type="Area2D" unique_id=1115017518]
+script = ExtResource("1_bto8y")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=302460551]
+scale = Vector2(1.5, 1.5)
+region_rect = Rect2(320, 320, 64, 64)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1551016752]
+position = Vector2(0, 8)
+shape = SubResource("RectangleShape2D_34g1n")
+debug_color = Color(0, 0, 0, 0.41960785)
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

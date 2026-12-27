@@ -1,0 +1,203 @@
+[gd_scene format=3 uid="uid://ct6lyucq2yibv"]
+
+[ext_resource type="Script" uid="uid://blq1a4mo4jkxh" path="res://Scripts/pause_menu.gd" id="1_3ofxm"]
+[ext_resource type="FontFile" uid="uid://b4hg8jt1vtuie" path="res://Assets/Fonts/KGThisIsNotGoodbye.ttf" id="2_3vpsg"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_hdmo1"]
+bg_color = Color(0.18039216, 0.34117648, 0.20392157, 1)
+skew = Vector2(0.095, 0.07)
+border_width_left = 8
+border_width_top = 3
+border_color = Color(1, 1, 1, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+corner_detail = 20
+shadow_size = 4
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_bk4by"]
+bg_color = Color(0.7764706, 0.101960786, 0.101960786, 1)
+skew = Vector2(0.095, 0.07)
+border_width_left = 8
+border_width_top = 3
+border_color = Color(1, 1, 1, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+corner_detail = 20
+shadow_size = 4
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_dpngt"]
+bg_color = Color(0.18039216, 0.34117648, 0.20392157, 0.7254902)
+skew = Vector2(0.095, 0.07)
+border_width_left = 8
+border_width_top = 3
+border_color = Color(1, 1, 1, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+corner_detail = 20
+shadow_size = 4
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_1l4br"]
+bg_color = Color(0.7764706, 0.101960786, 0.101960786, 1)
+skew = Vector2(0.095, 0.07)
+border_width_left = 8
+border_width_top = 3
+border_color = Color(1, 1, 1, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+corner_detail = 20
+shadow_size = 4
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_fdcq2"]
+bg_color = Color(0.18039216, 0.34117648, 0.20392157, 0.7254902)
+skew = Vector2(0.095, 0.07)
+border_width_left = 8
+border_width_top = 3
+border_color = Color(1, 1, 1, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+corner_detail = 20
+shadow_size = 4
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_fkqoj"]
+bg_color = Color(0.7764706, 0.101960786, 0.101960786, 1)
+skew = Vector2(0.095, 0.07)
+border_width_left = 8
+border_width_top = 3
+border_color = Color(1, 1, 1, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+corner_detail = 20
+shadow_size = 4
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_3vpsg"]
+bg_color = Color(0.18039216, 0.34117648, 0.20392157, 0.7254902)
+skew = Vector2(0.095, 0.07)
+border_width_left = 8
+border_width_top = 3
+border_color = Color(1, 1, 1, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+corner_detail = 20
+shadow_size = 4
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_0l0iq"]
+bg_color = Color(0.7764706, 0.101960786, 0.101960786, 1)
+skew = Vector2(0.095, 0.07)
+border_width_left = 8
+border_width_top = 3
+border_color = Color(1, 1, 1, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+corner_detail = 20
+shadow_size = 4
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_brp0d"]
+bg_color = Color(0.18039216, 0.34117648, 0.20392157, 0.7254902)
+skew = Vector2(0.095, 0.07)
+border_width_left = 8
+border_width_top = 3
+border_color = Color(1, 1, 1, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+corner_detail = 20
+shadow_size = 4
+
+[node name="PauseMenu" type="CanvasLayer" unique_id=415728517]
+process_mode = 3
+
+[node name="Control" type="Control" parent="." unique_id=929479094]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_3ofxm")
+
+[node name="ExitButton" type="Button" parent="Control" unique_id=1950373111]
+custom_minimum_size = Vector2(1.085, 0)
+layout_mode = 0
+offset_left = 97.0
+offset_top = 475.0
+offset_right = 408.0
+offset_bottom = 574.0
+scale = Vector2(0.76, 0.76)
+theme_override_fonts/font = ExtResource("2_3vpsg")
+theme_override_font_sizes/font_size = 63
+theme_override_styles/normal = SubResource("StyleBoxFlat_hdmo1")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_bk4by")
+theme_override_styles/hover = SubResource("StyleBoxFlat_dpngt")
+text = "Çıkış"
+
+[node name="SettingsButton" type="Button" parent="Control" unique_id=1234005983]
+custom_minimum_size = Vector2(1.085, 0)
+layout_mode = 0
+offset_left = 97.0
+offset_top = 251.0
+offset_right = 408.0
+offset_bottom = 350.0
+scale = Vector2(0.76, 0.76)
+theme_override_fonts/font = ExtResource("2_3vpsg")
+theme_override_font_sizes/font_size = 63
+theme_override_styles/normal = SubResource("StyleBoxFlat_hdmo1")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_1l4br")
+theme_override_styles/hover = SubResource("StyleBoxFlat_fdcq2")
+text = "Ayarlar"
+
+[node name="ResumeButton" type="Button" parent="Control" unique_id=1504111517]
+custom_minimum_size = Vector2(1.085, 0)
+layout_mode = 0
+offset_left = 97.0
+offset_top = 133.0
+offset_right = 408.12433
+offset_bottom = 232.0
+scale = Vector2(0.76, 0.76)
+theme_override_fonts/font = ExtResource("2_3vpsg")
+theme_override_font_sizes/font_size = 63
+theme_override_styles/normal = SubResource("StyleBoxFlat_hdmo1")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_fkqoj")
+theme_override_styles/hover = SubResource("StyleBoxFlat_3vpsg")
+text = "Devam Et"
+
+[node name="MainMenuButton" type="Button" parent="Control" unique_id=799935487]
+custom_minimum_size = Vector2(1.085, 0)
+layout_mode = 0
+offset_left = 97.0
+offset_top = 363.0
+offset_right = 414.0
+offset_bottom = 462.0
+scale = Vector2(0.76, 0.76)
+theme_override_fonts/font = ExtResource("2_3vpsg")
+theme_override_font_sizes/font_size = 63
+theme_override_styles/normal = SubResource("StyleBoxFlat_hdmo1")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_0l0iq")
+theme_override_styles/hover = SubResource("StyleBoxFlat_brp0d")
+text = "Ana Menü"
+
+[node name="ColorRect" type="ColorRect" parent="Control" unique_id=475236117]
+z_index = -1
+layout_mode = 0
+offset_left = -15.0
+offset_top = -11.0
+offset_right = 1165.0
+offset_bottom = 664.0
+mouse_filter = 2
+color = Color(0.037576616, 0.22021997, 0.3219283, 1)

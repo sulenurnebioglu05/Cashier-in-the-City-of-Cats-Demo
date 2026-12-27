@@ -1,0 +1,225 @@
+[gd_scene format=3 uid="uid://x7rev0ewqhmi"]
+
+[ext_resource type="Script" uid="uid://cktcqll487dyr" path="res://Scripts/intro.gd" id="1_1ifkm"]
+[ext_resource type="Texture2D" uid="uid://de73mqv4mnoel" path="res://Assets/Textures/cashier_in_the_city_of_cats_intro/1.jpg" id="2_i6uti"]
+[ext_resource type="PackedScene" uid="uid://cjanwm3sy2x37" path="res://Scenes/Levels/Level_01.tscn" id="2_u4djc"]
+[ext_resource type="Texture2D" uid="uid://bo2h0q86p3a85" path="res://Assets/Textures/cashier_in_the_city_of_cats_intro/2.jpg" id="3_jume1"]
+[ext_resource type="Texture2D" uid="uid://cicgiwtmrj233" path="res://Assets/Textures/cashier_in_the_city_of_cats_intro/3.jpg" id="4_u4djc"]
+[ext_resource type="Texture2D" uid="uid://bd8axv8k7otgj" path="res://Assets/Textures/cashier_in_the_city_of_cats_intro/4.jpg" id="5_1ifkm"]
+[ext_resource type="Texture2D" uid="uid://piq4hcunud6v" path="res://Assets/Textures/cashier_in_the_city_of_cats_intro/5.jpg" id="6_3gl2s"]
+[ext_resource type="Texture2D" uid="uid://bltjfua4domy5" path="res://Assets/Textures/cashier_in_the_city_of_cats_intro/6.jpg" id="7_tky4j"]
+[ext_resource type="Texture2D" uid="uid://c5pwlu25ft2nm" path="res://Assets/Textures/cashier_in_the_city_of_cats_intro/7.jpg" id="8_mxtcm"]
+[ext_resource type="FontFile" uid="uid://b4hg8jt1vtuie" path="res://Assets/Fonts/KGThisIsNotGoodbye.ttf" id="10_1ifkm"]
+[ext_resource type="AudioStream" uid="uid://cplwe0g5kb7iq" path="res://Assets/Sound/FX/nokia-mozart-40.mp3" id="10_3gl2s"]
+[ext_resource type="AudioStream" uid="uid://ojhfanxco7m6" path="res://Assets/Sound/FX/freesound_community-cell-phone-hang-up-100514.mp3" id="11_tky4j"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_3gl2s"]
+bg_color = Color(0, 0, 0, 0.93333334)
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+
+[sub_resource type="SystemFont" id="SystemFont_1ifkm"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_tky4j"]
+bg_color = Color(0.18039216, 0.34117648, 0.20392157, 1)
+skew = Vector2(0.095, 0.07)
+border_width_left = 8
+border_width_top = 3
+border_color = Color(1, 1, 1, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+corner_detail = 20
+shadow_size = 4
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_s0ukt"]
+bg_color = Color(0.7764706, 0.101960786, 0.101960786, 1)
+skew = Vector2(0.095, 0.07)
+border_width_left = 8
+border_width_top = 3
+border_color = Color(1, 1, 1, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+shadow_size = 4
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_adgme"]
+bg_color = Color(0.18039216, 0.34117648, 0.20392157, 0.7254902)
+skew = Vector2(0.095, 0.07)
+border_width_left = 8
+border_width_top = 3
+border_color = Color(1, 1, 1, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+shadow_size = 4
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_mxtcm"]
+bg_color = Color(0.18039216, 0.34117648, 0.20392157, 1)
+skew = Vector2(0.095, 0.07)
+border_width_left = 8
+border_width_top = 3
+border_color = Color(1, 1, 1, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+corner_detail = 20
+shadow_size = 4
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_84ntb"]
+bg_color = Color(0.7764706, 0.101960786, 0.101960786, 1)
+skew = Vector2(0.095, 0.07)
+border_width_left = 8
+border_width_top = 3
+border_color = Color(1, 1, 1, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+corner_detail = 20
+shadow_size = 4
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_3ns3l"]
+bg_color = Color(0.18039216, 0.34117648, 0.20392157, 0.7254902)
+skew = Vector2(0.095, 0.07)
+border_width_left = 8
+border_width_top = 3
+border_color = Color(1, 1, 1, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+corner_detail = 20
+shadow_size = 4
+
+[node name="Intro" type="Control" unique_id=1486049938]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_1ifkm")
+first_level_scene = ExtResource("2_u4djc")
+story_images = Array[Texture2D]([ExtResource("2_i6uti"), ExtResource("2_i6uti"), ExtResource("2_i6uti"), ExtResource("3_jume1"), ExtResource("4_u4djc"), ExtResource("4_u4djc"), ExtResource("5_1ifkm"), ExtResource("6_3gl2s"), ExtResource("7_tky4j"), ExtResource("7_tky4j"), ExtResource("8_mxtcm")])
+intro_music = ExtResource("10_3gl2s")
+stop_music_at_image = 9
+special_image_sfx = ExtResource("11_tky4j")
+
+[node name="Background" type="TextureRect" parent="." unique_id=1690021746]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_i6uti")
+
+[node name="StoryPanel" type="Panel" parent="." unique_id=1980490903]
+layout_mode = 1
+anchors_preset = -1
+anchor_top = 0.82500005
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_3gl2s")
+
+[node name="StoryLabel" type="RichTextLabel" parent="StoryPanel" unique_id=1559510868]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 36.0
+offset_top = 14.399963
+offset_right = -133.0
+offset_bottom = -12.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/normal_font = SubResource("SystemFont_1ifkm")
+theme_override_font_sizes/normal_font_size = 20
+
+[node name="SkipButton" type="Button" parent="." unique_id=1557748311]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -99.0
+offset_top = -60.0
+offset_right = -12.0
+offset_bottom = -11.0
+grow_horizontal = 0
+grow_vertical = 0
+theme_override_fonts/font = ExtResource("10_1ifkm")
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxFlat_tky4j")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_s0ukt")
+theme_override_styles/hover = SubResource("StyleBoxFlat_adgme")
+text = "Atla"
+
+[node name="Label" type="Label" parent="." unique_id=2129029775]
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 1030.0
+offset_top = -108.0
+offset_right = 1139.0
+offset_bottom = -89.0
+grow_vertical = 0
+theme_override_fonts/font = ExtResource("10_1ifkm")
+theme_override_font_sizes/font_size = 12
+text = "BOŞLUK ile devam et"
+
+[node name="EndButtonsContainer" type="Control" parent="." unique_id=730829199]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="MainMenuButton" type="Button" parent="EndButtonsContainer" unique_id=1669622022]
+custom_minimum_size = Vector2(1.085, 0)
+layout_mode = 0
+offset_left = 371.0
+offset_top = 470.0
+offset_right = 518.7143
+offset_bottom = 517.0
+theme_override_fonts/font = ExtResource("10_1ifkm")
+theme_override_font_sizes/font_size = 28
+theme_override_styles/normal = SubResource("StyleBoxFlat_mxtcm")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_84ntb")
+theme_override_styles/hover = SubResource("StyleBoxFlat_3ns3l")
+text = "Ana Menü"
+
+[node name="QuitButton" type="Button" parent="EndButtonsContainer" unique_id=1970670621]
+custom_minimum_size = Vector2(1.085, 0)
+layout_mode = 0
+offset_left = 608.0
+offset_top = 470.0
+offset_right = 755.7143
+offset_bottom = 517.0
+theme_override_fonts/font = ExtResource("10_1ifkm")
+theme_override_font_sizes/font_size = 28
+theme_override_styles/normal = SubResource("StyleBoxFlat_mxtcm")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_84ntb")
+theme_override_styles/hover = SubResource("StyleBoxFlat_3ns3l")
+text = "Çıkış"
+
+[node name="FadeOverlay" type="ColorRect" parent="." unique_id=1927116901]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 1)

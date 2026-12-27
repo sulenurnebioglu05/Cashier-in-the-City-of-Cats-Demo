@@ -1,0 +1,247 @@
+[gd_scene format=3 uid="uid://o8prikouhkl0"]
+
+[ext_resource type="Script" uid="uid://djc3o8ec8rixi" path="res://Scripts/settings.gd" id="1_bvb5x"]
+[ext_resource type="FontFile" uid="uid://b4hg8jt1vtuie" path="res://Assets/Fonts/KGThisIsNotGoodbye.ttf" id="2_m840i"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_cvb01"]
+bg_color = Color(0.18039216, 0.34117648, 0.20392157, 1)
+skew = Vector2(0.095, 0.07)
+border_width_left = 8
+border_width_top = 3
+border_color = Color(1, 1, 1, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+corner_detail = 20
+shadow_size = 4
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_n5jbu"]
+bg_color = Color(0.7764706, 0.101960786, 0.101960786, 1)
+skew = Vector2(0.095, 0.07)
+border_width_left = 8
+border_width_top = 3
+border_color = Color(1, 1, 1, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+corner_detail = 20
+shadow_size = 4
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_681lq"]
+bg_color = Color(0.18039216, 0.34117648, 0.20392157, 0.7254902)
+skew = Vector2(0.095, 0.07)
+border_width_left = 8
+border_width_top = 3
+border_color = Color(1, 1, 1, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+corner_detail = 20
+shadow_size = 4
+
+[node name="Settings" type="Control" unique_id=1635299126]
+process_mode = 2
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_bvb5x")
+metadata/_edit_vertical_guides_ = [493.0, -400.0]
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1068218661]
+z_index = -1
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0.076062076, 0.21138014, 0.35106328, 0.67058825)
+
+[node name="Title" type="Label" parent="." unique_id=1064375239]
+z_index = 2
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 547.0
+offset_top = 5.0
+offset_right = -440.0
+offset_bottom = -566.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("2_m840i")
+theme_override_font_sizes/font_size = 50
+text = "Ayarlar"
+
+[node name="BackButton" type="Button" parent="." unique_id=1921260202]
+layout_mode = 1
+offset_left = 405.0
+offset_top = 19.0
+offset_right = 507.0
+offset_bottom = 73.0
+theme_override_fonts/font = ExtResource("2_m840i")
+theme_override_font_sizes/font_size = 28
+theme_override_styles/normal = SubResource("StyleBoxFlat_cvb01")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_n5jbu")
+theme_override_styles/hover = SubResource("StyleBoxFlat_681lq")
+text = "Geri"
+
+[node name="MuzikSes" type="Label" parent="." unique_id=463352735]
+z_index = 2
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -80.0
+offset_top = -81.0
+offset_right = 21.0
+offset_bottom = -45.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("2_m840i")
+theme_override_font_sizes/font_size = 23
+text = "Müzik  100"
+
+[node name="SesEfektleriSes" type="Label" parent="." unique_id=1754889842]
+z_index = 2
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -80.0
+offset_top = 29.0
+offset_right = 94.0
+offset_bottom = 65.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("2_m840i")
+theme_override_font_sizes/font_size = 23
+text = "Ses Efektleri  100"
+
+[node name="DiyalogSes" type="Label" parent="." unique_id=1828393775]
+z_index = 2
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -79.0
+offset_top = 129.0
+offset_right = 37.0
+offset_bottom = 165.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("2_m840i")
+theme_override_font_sizes/font_size = 23
+text = "Diyalog 100"
+
+[node name="AnaSes" type="Label" parent="." unique_id=912278682]
+z_index = 2
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -79.0
+offset_top = -174.0
+offset_right = 44.0
+offset_bottom = -138.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("2_m840i")
+theme_override_font_sizes/font_size = 23
+text = "Ana Ses 100"
+
+[node name="SesEfektleriVolumeSlider" type="HSlider" parent="." unique_id=22101359]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -80.0
+offset_top = 65.0
+offset_right = 220.0
+offset_bottom = 81.0
+grow_horizontal = 2
+grow_vertical = 2
+value = 100.0
+
+[node name="DiyalogVolumeSlider" type="HSlider" parent="." unique_id=493820501]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -80.0
+offset_top = 167.0
+offset_right = 220.0
+offset_bottom = 183.0
+grow_horizontal = 2
+grow_vertical = 2
+value = 100.0
+
+[node name="MuzikSesVolumeSlider" type="HSlider" parent="." unique_id=77994074]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -80.0
+offset_top = -38.0
+offset_right = 220.0
+offset_bottom = -22.0
+grow_horizontal = 2
+grow_vertical = 2
+value = 100.0
+
+[node name="AnaSesVolumeSlider" type="HSlider" parent="." unique_id=580909016]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -80.0
+offset_top = -135.0
+offset_right = 220.0
+offset_bottom = -119.0
+grow_horizontal = 2
+grow_vertical = 2
+value = 100.0
+
+[node name="FullscreenCheckButton" type="CheckButton" parent="." unique_id=1728329511]
+layout_mode = 0
+offset_left = 495.0
+offset_top = 538.0
+offset_right = 622.0
+offset_bottom = 572.0
+theme_override_fonts/font = ExtResource("2_m840i")
+theme_override_font_sizes/font_size = 19
+text = "Tam Ekran"
+
+[node name="Label" type="Label" parent="." unique_id=1777332428]
+layout_mode = 0
+offset_left = 657.0
+offset_top = 524.0
+offset_right = 794.0
+offset_bottom = 605.0
+theme_override_fonts/font = ExtResource("2_m840i")
+text = "Hareket et: W A D  ve  ← ↑ → 
+Konuş: X
+Bölümü Sıfırla: R"

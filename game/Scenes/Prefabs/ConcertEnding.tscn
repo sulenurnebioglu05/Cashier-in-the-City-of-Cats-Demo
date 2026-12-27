@@ -1,0 +1,222 @@
+[gd_scene format=3 uid="uid://4660vjolbg8q"]
+
+[ext_resource type="Script" uid="uid://cktcqll487dyr" path="res://Scripts/intro.gd" id="1_w6133"]
+[ext_resource type="PackedScene" uid="uid://blms8ejk3safu" path="res://Scenes/Prefabs/main_menu.tscn" id="2_ys65d"]
+[ext_resource type="AudioStream" uid="uid://cq8p84a45ivgg" path="res://Assets/Sound/FX/Manifest - Toz Pembe (Instrumental).mp3" id="3_tpnrg"]
+[ext_resource type="Texture2D" uid="uid://lq3p5akqie6p" path="res://Assets/Textures/kedifestson.png" id="4_awscx"]
+[ext_resource type="FontFile" uid="uid://b4hg8jt1vtuie" path="res://Assets/Fonts/KGThisIsNotGoodbye.ttf" id="8_1bdh1"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_3gl2s"]
+bg_color = Color(0, 0, 0, 0.93333334)
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+
+[sub_resource type="SystemFont" id="SystemFont_1ifkm"]
+subpixel_positioning = 0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_tky4j"]
+bg_color = Color(0.18039216, 0.34117648, 0.20392157, 1)
+skew = Vector2(0.095, 0.07)
+border_width_left = 8
+border_width_top = 3
+border_color = Color(1, 1, 1, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+corner_detail = 20
+shadow_size = 4
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_s0ukt"]
+bg_color = Color(0.7764706, 0.101960786, 0.101960786, 1)
+skew = Vector2(0.095, 0.07)
+border_width_left = 8
+border_width_top = 3
+border_color = Color(1, 1, 1, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+shadow_size = 4
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_adgme"]
+bg_color = Color(0.18039216, 0.34117648, 0.20392157, 0.7254902)
+skew = Vector2(0.095, 0.07)
+border_width_left = 8
+border_width_top = 3
+border_color = Color(1, 1, 1, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+shadow_size = 4
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_c37m3"]
+bg_color = Color(0.18039216, 0.34117648, 0.20392157, 1)
+skew = Vector2(0.095, 0.07)
+border_width_left = 8
+border_width_top = 3
+border_color = Color(1, 1, 1, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+corner_detail = 20
+shadow_size = 4
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_xhvml"]
+bg_color = Color(0.7764706, 0.101960786, 0.101960786, 1)
+skew = Vector2(0.095, 0.07)
+border_width_left = 8
+border_width_top = 3
+border_color = Color(1, 1, 1, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+corner_detail = 20
+shadow_size = 4
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_aa274"]
+bg_color = Color(0.18039216, 0.34117648, 0.20392157, 0.7254902)
+skew = Vector2(0.095, 0.07)
+border_width_left = 8
+border_width_top = 3
+border_color = Color(1, 1, 1, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+corner_detail = 20
+shadow_size = 4
+
+[node name="Intro" type="Control" unique_id=1486049938]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_w6133")
+first_level_scene = ExtResource("2_ys65d")
+enable_special_image_event = false
+stop_music_on_finish = true
+show_ending_immediately = true
+ending_music = ExtResource("3_tpnrg")
+is_ending_scene = true
+ending_final_image = ExtResource("4_awscx")
+main_menu_scene = ExtResource("2_ys65d")
+story_texts = Array[String]([])
+
+[node name="Background" type="TextureRect" parent="." unique_id=1690021746]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="StoryPanel" type="Panel" parent="." unique_id=1980490903]
+layout_mode = 1
+anchors_preset = -1
+anchor_top = 0.82500005
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_3gl2s")
+
+[node name="StoryLabel" type="RichTextLabel" parent="StoryPanel" unique_id=1559510868]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 36.0
+offset_top = 14.399963
+offset_right = -133.0
+offset_bottom = -12.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/normal_font = SubResource("SystemFont_1ifkm")
+theme_override_font_sizes/normal_font_size = 20
+
+[node name="SkipButton" type="Button" parent="." unique_id=1557748311]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -99.0
+offset_top = -60.0
+offset_right = -12.0
+offset_bottom = -11.0
+grow_horizontal = 0
+grow_vertical = 0
+theme_override_fonts/font = ExtResource("8_1bdh1")
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxFlat_tky4j")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_s0ukt")
+theme_override_styles/hover = SubResource("StyleBoxFlat_adgme")
+text = "Geç"
+
+[node name="ContinueLabel" type="Label" parent="." unique_id=2129029775]
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 1030.0
+offset_top = -108.0
+offset_right = 1139.0
+offset_bottom = -89.0
+grow_vertical = 0
+theme_override_fonts/font = ExtResource("8_1bdh1")
+theme_override_font_sizes/font_size = 12
+text = "BOŞLUK ile devam et"
+
+[node name="EndButtonsContainer" type="Control" parent="." unique_id=2107351449]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="MainMenuButton" type="Button" parent="EndButtonsContainer" unique_id=792007613]
+custom_minimum_size = Vector2(1.085, 0)
+layout_mode = 0
+offset_left = 369.0
+offset_top = 470.0
+offset_right = 516.7143
+offset_bottom = 517.0
+theme_override_fonts/font = ExtResource("8_1bdh1")
+theme_override_font_sizes/font_size = 28
+theme_override_styles/normal = SubResource("StyleBoxFlat_c37m3")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_xhvml")
+theme_override_styles/hover = SubResource("StyleBoxFlat_aa274")
+text = "Ana Menü"
+
+[node name="QuitButton" type="Button" parent="EndButtonsContainer" unique_id=614045370]
+custom_minimum_size = Vector2(1.085, 0)
+layout_mode = 0
+offset_left = 606.0
+offset_top = 470.0
+offset_right = 753.7143
+offset_bottom = 517.0
+theme_override_fonts/font = ExtResource("8_1bdh1")
+theme_override_font_sizes/font_size = 28
+theme_override_styles/normal = SubResource("StyleBoxFlat_c37m3")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_xhvml")
+theme_override_styles/hover = SubResource("StyleBoxFlat_aa274")
+text = "Çıkış"
+
+[node name="FadeOverlay" type="ColorRect" parent="." unique_id=603011895]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 1)

@@ -1,0 +1,141 @@
+[gd_scene format=3 uid="uid://7wtocfxgl23q"]
+
+[ext_resource type="Script" uid="uid://paym4sticblg" path="res://Scripts/DialogueUI.gd" id="1_n61mo"]
+[ext_resource type="FontFile" uid="uid://b4hg8jt1vtuie" path="res://Assets/Fonts/KGThisIsNotGoodbye.ttf" id="2_fpx70"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_n61mo"]
+bg_color = Color(0, 0, 0, 0.93333334)
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_fpx70"]
+bg_color = Color(0, 0, 0, 0.93333334)
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_npx7d"]
+bg_color = Color(0.17254902, 0.17254902, 0.16470589, 0.93333334)
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_4yl20"]
+bg_color = Color(0.17254902, 0.17254902, 0.16470589, 0.93333334)
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
+
+[sub_resource type="FontFile" id="FontFile_5v11l"]
+cache/0/variation_coordinates = {}
+cache/0/face_index = 0
+cache/0/embolden = 0.0
+cache/0/transform = Transform2D(1, 0, 0, 1, 0, 0)
+cache/0/spacing_top = 0
+cache/0/spacing_bottom = 0
+cache/0/spacing_space = 0
+cache/0/spacing_glyph = 0
+cache/0/baseline_offset = 0.0
+cache/0/16/0/ascent = 0.0
+cache/0/16/0/descent = 0.0
+cache/0/16/0/underline_position = 0.0
+cache/0/16/0/underline_thickness = 0.0
+cache/0/16/0/scale = 1.0
+cache/0/20/0/ascent = 0.0
+cache/0/20/0/descent = 0.0
+cache/0/20/0/underline_position = 0.0
+cache/0/20/0/underline_thickness = 0.0
+cache/0/20/0/scale = 1.0
+
+[node name="DialogueUI" type="CanvasLayer" unique_id=1895703538]
+script = ExtResource("1_n61mo")
+
+[node name="DialoguePanel" type="Panel" parent="." unique_id=2008145366]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 498.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_n61mo")
+
+[node name="ChoiceButton1" type="Button" parent="DialoguePanel" unique_id=315121697]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.41319445
+anchor_top = -2.4666667
+anchor_right = 0.5868056
+anchor_bottom = -1.8
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_fpx70")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_npx7d")
+theme_override_styles/hover = SubResource("StyleBoxFlat_4yl20")
+metadata/_edit_use_anchors_ = true
+
+[node name="ChoiceButton2" type="Button" parent="DialoguePanel" unique_id=1255685284]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.41319445
+anchor_top = -1.62
+anchor_right = 0.5868056
+anchor_bottom = -0.9533333
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_fpx70")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_npx7d")
+theme_override_styles/hover = SubResource("StyleBoxFlat_4yl20")
+metadata/_edit_use_anchors_ = true
+
+[node name="NameLabel" type="Label" parent="DialoguePanel" unique_id=1492776983]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.019000001
+anchor_top = 0.024
+anchor_right = 0.08400001
+anchor_bottom = 0.22700001
+offset_left = 0.11199951
+offset_top = 0.031999826
+offset_right = 33.231995
+offset_bottom = 12.333996
+theme_override_fonts/font = ExtResource("2_fpx70")
+theme_override_font_sizes/font_size = 30
+
+[node name="DialogueLabel" type="Label" parent="DialoguePanel" unique_id=2140611702]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.017
+anchor_top = 0.21700001
+anchor_right = 0.98300004
+anchor_bottom = 0.93700004
+offset_left = 15.415998
+offset_top = 11.97797
+offset_right = -28.416016
+offset_bottom = 0.040985107
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = SubResource("FontFile_5v11l")
+theme_override_font_sizes/font_size = 20
+
+[node name="NPCFullBody" type="TextureRect" parent="DialoguePanel" unique_id=369162805]
+z_index = -1
+layout_mode = 1
+offset_left = 581.0
+offset_top = -490.0
+offset_right = 1143.0
+offset_bottom = 423.25
+mouse_filter = 2
+stretch_mode = 5
+
+[node name="PlayerFullBody" type="TextureRect" parent="DialoguePanel" unique_id=177176189]
+z_index = -1
+layout_mode = 1
+offset_left = -7.0
+offset_top = -503.0
+offset_right = 555.0
+offset_bottom = 410.25
+mouse_filter = 2
+stretch_mode = 5

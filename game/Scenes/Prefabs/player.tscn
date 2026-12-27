@@ -1,0 +1,135 @@
+[gd_scene format=3 uid="uid://w7m6tehvvy3g"]
+
+[ext_resource type="Script" uid="uid://ba2umthd5ts2v" path="res://Scripts/player.gd" id="1_qt7d6"]
+[ext_resource type="Texture2D" uid="uid://bmtpyx8t5wrad" path="res://Assets/Textures/Adsız 320_202612081838_01587.png" id="2_fdt7q"]
+[ext_resource type="Texture2D" uid="uid://b3et5fvcgfqpn" path="res://Assets/Textures/CloudTexture.png" id="3_8vxmb"]
+[ext_resource type="Texture2D" uid="uid://brur8d4g1n2x3" path="res://Assets/Textures/Adsız 320 - Kopyala_202612270545_20680.png" id="3_68wta"]
+[ext_resource type="Texture2D" uid="uid://cjmoo57x05ni7" path="res://Assets/Spritesheet/stand.png" id="3_ak25i"]
+[ext_resource type="Texture2D" uid="uid://bkr8e0q65g5cg" path="res://Assets/Spritesheet/jump2.png" id="3_fdt7q"]
+[ext_resource type="Texture2D" uid="uid://c8yyrjuyu8mip" path="res://Assets/Textures/Adsız 320 - Kopyala_202612270550_35871.png" id="4_b8ttq"]
+[ext_resource type="Texture2D" uid="uid://btcmd4tiyu65i" path="res://Assets/Spritesheet/jump1.png" id="4_k7ict"]
+[ext_resource type="Texture2D" uid="uid://drll8hkdm8v74" path="res://Assets/Spritesheet/walk1.png" id="5_68wta"]
+[ext_resource type="Texture2D" uid="uid://il1lrsmkj1uh" path="res://Assets/Spritesheet/walk2.png" id="6_b8ttq"]
+[ext_resource type="FontFile" uid="uid://b4hg8jt1vtuie" path="res://Assets/Fonts/KGThisIsNotGoodbye.ttf" id="9_k7ict"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_4nss6"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_ak25i")
+}],
+"loop": 1,
+"name": &"Idle",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.5,
+"texture": ExtResource("3_fdt7q")
+}, {
+"duration": 4.0,
+"texture": ExtResource("4_k7ict")
+}],
+"loop": 1,
+"name": &"Jump",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 2.0,
+"texture": ExtResource("6_b8ttq")
+}, {
+"duration": 2.0,
+"texture": ExtResource("5_68wta")
+}],
+"loop": 1,
+"name": &"Walk",
+"speed": 8.0
+}]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_n4sts"]
+radius = 22.0
+height = 90.0
+
+[sub_resource type="Curve" id="Curve_m2jh0"]
+_data = [Vector2(0, 0), 0.0, 0.0, 0, 0, Vector2(0.246032, 1), 0.0, 0.0, 0, 0, Vector2(1, 0), 0.0, 0.0, 0, 0]
+point_count = 3
+
+[sub_resource type="Gradient" id="Gradient_3gc37"]
+offsets = PackedFloat32Array(0.25, 1)
+colors = PackedColorArray(1, 1, 1, 1, 0, 0, 0, 0)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_tvbjh"]
+size = Vector2(58, 69)
+
+[node name="Player" type="CharacterBody2D" unique_id=1136410638 groups=["Player"]]
+scale = Vector2(0.955, 0.955)
+script = ExtResource("1_qt7d6")
+pose_names = Array[String](["Normal", "Angry", "Happy"])
+pose_textures = Array[Texture2D]([ExtResource("2_fdt7q"), ExtResource("3_68wta"), ExtResource("4_b8ttq")])
+
+[node name="ExclamationLabel" type="Label" parent="." unique_id=2804566]
+visible = false
+offset_left = 19.895288
+offset_top = -112.041885
+offset_right = 105.89529
+offset_bottom = -79.041885
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("9_k7ict")
+theme_override_font_sizes/font_size = 21
+text = "... ?!??!!?!"
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1730169332]
+position = Vector2(0, -48)
+sprite_frames = SubResource("SpriteFrames_4nss6")
+animation = &"Idle"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=86285967]
+position = Vector2(0, -38)
+shape = SubResource("CapsuleShape2D_n4sts")
+
+[node name="ParticleTrails" type="CPUParticles2D" parent="." unique_id=362641176]
+position = Vector2(2.08165e-12, -6)
+emitting = false
+amount = 20
+texture = ExtResource("3_8vxmb")
+lifetime = 0.4
+speed_scale = 0.8
+emission_shape = 1
+emission_sphere_radius = 5.0
+direction = Vector2(0, 0)
+gravity = Vector2(0, 0)
+damping_min = 1.0
+damping_max = 1.0
+scale_amount_min = 0.2
+scale_amount_max = 0.6
+scale_amount_curve = SubResource("Curve_m2jh0")
+color_ramp = SubResource("Gradient_3gc37")
+
+[node name="DeathParticles" type="CPUParticles2D" parent="." unique_id=688060242]
+position = Vector2(2.08165e-12, -33)
+emitting = false
+amount = 20
+lifetime = 0.6
+one_shot = true
+speed_scale = 1.2
+explosiveness = 1.0
+lifetime_randomness = 0.4
+emission_shape = 2
+emission_sphere_radius = 50.0
+direction = Vector2(0, 0)
+gravity = Vector2(0, 0)
+damping_min = 1.0
+damping_max = 1.0
+scale_amount_min = 15.0
+scale_amount_max = 30.0
+scale_amount_curve = SubResource("Curve_m2jh0")
+color_ramp = SubResource("Gradient_3gc37")
+
+[node name="Collision" type="Area2D" parent="." unique_id=510563260]
+position = Vector2(2.08165e-12, -48)
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Collision" unique_id=445865523]
+position = Vector2(0, 14.5)
+shape = SubResource("RectangleShape2D_tvbjh")
+
+[connection signal="body_entered" from="Collision" to="." method="_on_collision_body_entered"]

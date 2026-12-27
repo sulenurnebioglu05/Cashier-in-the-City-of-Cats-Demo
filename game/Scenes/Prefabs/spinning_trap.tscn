@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://ci777ngwpukef"]
+
+[ext_resource type="Script" uid="uid://dv3swmxmci5gg" path="res://Scripts/spinning_trap.gd" id="1_8sruf"]
+[ext_resource type="Texture2D" uid="uid://cvgshw2ak2oet" path="res://Assets/Textures/hareketli_tuzak.png" id="1_yfsjy"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_twl20"]
+size = Vector2(41, 41)
+
+[node name="SpinningTrap" type="Area2D" unique_id=181832302 groups=["Traps"]]
+script = ExtResource("1_8sruf")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=406386263]
+texture = ExtResource("1_yfsjy")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1496780965]
+position = Vector2(0, -0.5)
+shape = SubResource("RectangleShape2D_twl20")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

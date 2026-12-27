@@ -1,0 +1,40 @@
+[gd_scene format=3 uid="uid://bssjjygu83iwl"]
+
+[ext_resource type="Script" uid="uid://da11xjja1ocm7" path="res://Scripts/AudioManager.gd" id="1_hp1cr"]
+[ext_resource type="AudioStream" uid="uid://cyjn00m1ehkp1" path="res://Assets/Sound/FX/jump.wav" id="2_esrla"]
+[ext_resource type="AudioStream" uid="uid://d2yw2hs5pd8cm" path="res://Assets/Sound/FX/coin_pickup.wav" id="3_qes3j"]
+[ext_resource type="AudioStream" uid="uid://dhtmd5pixldwa" path="res://Assets/Sound/FX/Jack _and_Jill_inst.mp3" id="3_qy2l1"]
+[ext_resource type="AudioStream" uid="uid://bq8fhpofx4sr3" path="res://Assets/Sound/FX/action_jump.mp3" id="3_s2x08"]
+[ext_resource type="AudioStream" uid="uid://b5gyns7mtiq0d" path="res://Assets/Sound/FX/hurt.wav" id="4_84782"]
+[ext_resource type="AudioStream" uid="uid://cbquowt7cd3d6" path="res://Assets/Sound/FX/level_complete.wav" id="5_84782"]
+[ext_resource type="AudioStream" uid="uid://dryku0wji5v3k" path="res://Assets/Sound/FX/roblox_ugh.wav" id="5_s2x08"]
+[ext_resource type="AudioStream" uid="uid://4qnnah5mbxlo" path="res://Assets/Sound/FX/orb.mp3" id="6_s2x08"]
+
+[node name="AudioManager" type="Node" unique_id=619377598]
+script = ExtResource("1_hp1cr")
+game_music_stream = ExtResource("3_qy2l1")
+jump_stream = ExtResource("3_s2x08")
+death_stream = ExtResource("5_s2x08")
+coin_pickup_stream = ExtResource("6_s2x08")
+
+[node name="JumpSfx" type="AudioStreamPlayer" parent="." unique_id=1938253761]
+stream = ExtResource("2_esrla")
+volume_db = -3.0
+bus = &"SFX"
+
+[node name="CoinPickup" type="AudioStreamPlayer" parent="." unique_id=817962392]
+stream = ExtResource("3_qes3j")
+bus = &"SFX"
+
+[node name="DeathSfx" type="AudioStreamPlayer" parent="." unique_id=1742549480]
+stream = ExtResource("4_84782")
+volume_db = -3.0
+bus = &"SFX"
+
+[node name="RespawnSfx" type="AudioStreamPlayer" parent="." unique_id=1263078208]
+bus = &"SFX"
+
+[node name="LevelCompleteSfx" type="AudioStreamPlayer" parent="." unique_id=966637251]
+stream = ExtResource("5_84782")
+volume_db = -4.0
+bus = &"SFX"

@@ -1,0 +1,43 @@
+[gd_scene format=3 uid="uid://bfevv2nqn0ps8"]
+
+[ext_resource type="Script" uid="uid://boqei3e0psdsh" path="res://Scripts/npc.gd" id="1_sx7db"]
+[ext_resource type="FontFile" uid="uid://b4hg8jt1vtuie" path="res://Assets/Fonts/KGThisIsNotGoodbye.ttf" id="3_5ylbr"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_sx7db"]
+size = Vector2(59, 74)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_nmkfy"]
+bg_color = Color(0.53886867, 0.11171017, 0.14649257, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0, 0, 0, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[node name="NPC" type="Area2D" unique_id=1288754821]
+audio_bus_name = &"Dialogue"
+script = ExtResource("1_sx7db")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1765349852]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=253339058]
+position = Vector2(-0.5, 17)
+shape = SubResource("RectangleShape2D_sx7db")
+
+[node name="InteractionLabel" type="Label" parent="." unique_id=555611931]
+offset_left = -39.0
+offset_top = -65.0
+offset_right = 42.0
+offset_bottom = -37.0
+theme_override_fonts/font = ExtResource("3_5ylbr")
+theme_override_styles/normal = SubResource("StyleBoxFlat_nmkfy")
+text = "X  - Konuş"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1919388280]
+bus = &"Dialogue"

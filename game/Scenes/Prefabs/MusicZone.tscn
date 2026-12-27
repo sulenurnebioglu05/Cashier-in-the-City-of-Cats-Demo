@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://b6ntlqqbkspsr"]
+
+[ext_resource type="Script" uid="uid://cvaeb6py8uqdk" path="res://Scripts/music_zone.gd" id="1_wcvgr"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_4kxuq"]
+size = Vector2(47.5, 152)
+
+[node name="MusicZone" type="Area2D" unique_id=1987594454]
+script = ExtResource("1_wcvgr")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1888924780]
+position = Vector2(5, -76)
+shape = SubResource("RectangleShape2D_4kxuq")

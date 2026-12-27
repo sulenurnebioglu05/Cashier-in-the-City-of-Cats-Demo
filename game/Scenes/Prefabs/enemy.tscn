@@ -1,0 +1,78 @@
+[gd_scene format=3 uid="uid://cf21xiqgyewg1"]
+
+[ext_resource type="Script" uid="uid://c81k4fhlukruk" path="res://Scripts/enemy.gd" id="1_07cr6"]
+[ext_resource type="Texture2D" uid="uid://c0tpbi1ru6m33" path="res://Assets/Spritesheet/untitled_0001.png" id="2_ytpux"]
+[ext_resource type="Texture2D" uid="uid://bs0n2w4ex8xvg" path="res://Assets/Spritesheet/untitled_0003.png" id="3_07cr6"]
+[ext_resource type="Texture2D" uid="uid://rs1iv8kgaj0v" path="res://Assets/Spritesheet/untitled_0002.png" id="4_a801k"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_4kxuq"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_ytpux")
+}],
+"loop": 1,
+"name": &"Idle",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 0.5,
+"texture": ExtResource("3_07cr6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_a801k")
+}],
+"loop": 1,
+"name": &"Walk",
+"speed": 5.0
+}]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_ytpux"]
+radius = 43.0
+height = 90.0
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_4kxuq"]
+radius = 51.0
+height = 102.0
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_4kxuq"]
+size = Vector2(137, 75)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_07cr6"]
+size = Vector2(84, 89)
+
+[node name="Enemy" type="CharacterBody2D" unique_id=1904893911]
+script = ExtResource("1_07cr6")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1480605988]
+scale = Vector2(0.845, 0.845)
+sprite_frames = SubResource("SpriteFrames_4kxuq")
+animation = &"Idle"
+frame_progress = 0.3809662
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1024864811]
+position = Vector2(0, 12)
+shape = SubResource("CapsuleShape2D_ytpux")
+
+[node name="DetectionArea" type="Area2D" parent="." unique_id=587171628]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="DetectionArea" unique_id=1281816935]
+position = Vector2(-1, 15)
+shape = SubResource("CapsuleShape2D_4kxuq")
+
+[node name="DamageArea" type="Area2D" parent="." unique_id=437520991]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="DamageArea" unique_id=1289318090]
+position = Vector2(5.5, 22.5)
+shape = SubResource("RectangleShape2D_4kxuq")
+
+[node name="DamageArea2" type="Area2D" parent="." unique_id=111391131]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="DamageArea2" unique_id=3152829]
+position = Vector2(-2, 10.5)
+shape = SubResource("RectangleShape2D_07cr6")
+
+[connection signal="body_entered" from="DetectionArea" to="." method="_on_detection_area_2d_body_entered"]
+[connection signal="body_exited" from="DetectionArea" to="." method="_on_detection_area_2d_body_exited"]
+[connection signal="body_entered" from="DamageArea" to="." method="_on_damage_area_body_entered"]
+[connection signal="body_entered" from="DamageArea2" to="." method="_on_damage_area_body_entered"]

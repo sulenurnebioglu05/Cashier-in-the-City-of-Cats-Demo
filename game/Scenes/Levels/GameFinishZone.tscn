@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://b8anj2y6kuqlb"]
+
+[ext_resource type="Script" uid="uid://c5j23wiq1ll3u" path="res://Scripts/GameFinishZone.gd" id="1_vlr4k"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_4kxuq"]
+size = Vector2(145, 94)
+
+[node name="GameFinishZone" type="Area2D" unique_id=800697259]
+script = ExtResource("1_vlr4k")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1956769150]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1639488042]
+position = Vector2(-1, -1)
+shape = SubResource("RectangleShape2D_4kxuq")
